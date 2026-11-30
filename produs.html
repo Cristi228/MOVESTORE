@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalii Produs - MOVESTORE</title>
+    <meta name="description" content="Vezi detalii complete despre produsul ales pe MOVESTORE: preț, culori, mărimi și materiale.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <img src="imagini/image_5eeabe.png" alt="Logo MOVESTORE" class="logo">
+    <nav>
+        <a href="index.html">Acasă</a> |
+        <a href="produse.html">Produse</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="breadcrumbs"><a href="index.html">Acasă</a> &gt; <a href="produse.html">Produse</a> &gt; <span id="crumb-produs">Detalii produs</span></div>
+
+<main>
+    <div class="card">
+        <h1 id="p-titlu">Adidași Move Runner Pro</h1>
+        <figure>
+            <img id="p-img" src="imagini/Gemini_Generated_Image_9m516q9m516q9m51.jpg" alt="Produs MOVESTORE" width="320">
+            <figcaption id="p-caption">Model ușor pentru alergare și sală.</figcaption>
+        </figure>
+        <p><strong>Preț:</strong> <span id="p-pret">1250 MDL</span></p>
+        <p id="p-desc">Concepuți pentru alergare pe asfalt și antrenamente în sală, oferă amortizare excelentă și ventilație permanentă a piciorului.</p>
+        <ul id="p-lista">
+            <li><strong>Culori disponibile:</strong> Portocaliu, Negru, Alb</li>
+            <li><strong>Mărimi disponibile:</strong> 38, 39, 40, 41, 42, 43, 44</li>
+            <li><strong>Material:</strong> Plasă respirabilă (mesh) și talpă din spumă EVA</li>
+        </ul>
+        <br>
+        <div class="badge-2ore">⚡ Confirmăm stocul în maximum 2 ore!</div><br>
+        <a href="contact.html#formular-cerere" class="btn-comanda">Comandă acest produs</a>
+        <a href="produse.html" class="btn-comanda" style="background-color:#FFC107; color:#222;">← Înapoi la produse</a>
+    </div>
+</main>
+
+<script>
+const produse = {
+    adidasi: {
+        titlu: "Adidași Move Runner Pro",
+        img: "imagini/Gemini_Generated_Image_9m516q9m516q9m51.jpg",
+        caption: "Model ușor pentru alergare și sală.",
+        pret: "1250 MDL",
+        desc: "Concepuți pentru alergare pe asfalt și antrenamente în sală, oferă amortizare excelentă și ventilație permanentă a piciorului.",
+        culori: "Portocaliu, Negru, Alb",
+        marimi: "38, 39, 40, 41, 42, 43, 44",
+        material: "Plasă respirabilă (mesh) și talpă din spumă EVA"
+    },
+    trening: {
+        titlu: "Trening Sport MOVESTORE",
+        img: "imagini/Gemini_Generated_Image_7eoaem7eoaem7eoa.jpg",
+        caption: "Set hanorac și pantaloni pentru antrenament.",
+        pret: "1400 MDL",
+        desc: "Set complet format din hanorac cu glugă și pantaloni jogger, ideal pentru antrenamente în aer liber sau purtare zilnică.",
+        culori: "Portocaliu/Negru, Galben/Gri, Negru",
+        marimi: "S, M, L, XL, XXL",
+        material: "85% Bumbac organic, 15% Poliester"
+    },
+    tricou: {
+        titlu: "Tricou Fitness Dry-Move",
+        img: "imagini/Gemini_Generated_Image_k1dymtk1dymtk1dy.jpg",
+        caption: "Tricou cu uscare rapidă.",
+        pret: "450 MDL",
+        desc: "Tricou ușor și elastic care elimină rapid transpirația în timpul antrenamentelor intense.",
+        culori: "Galben solar, Portocaliu, Alb",
+        marimi: "XS, S, M, L, XL",
+        material: "100% Microfibră poliester respirabil"
+    },
+    rucsac: {
+        titlu: "Rucsac Sport MovePack 25L",
+        img: "imagini/Gemini_Generated_Image_3ee7b23ee7b23ee7.jpg",
+        caption: "Compartiment separat pentru încălțăminte.",
+        pret: "650 MDL",
+        desc: "Rucsac încăpător cu compartiment inferior ventilat pentru adidași și buzunare laterale pentru bidonul de apă.",
+        culori: "Negru cu detalii Portocalii, Galben",
+        marimi: "Mărime unică (25 Litri)",
+        material: "Poliester impermeabil 600D"
+    }
+};
+
+const params = new URLSearchParams(window.location.search);
+const item = produse[params.get("p")];
+if (item) {
+    document.title = item.titlu + " - MOVESTORE";
+    document.getElementById("crumb-produs").textContent = item.titlu;
+    document.getElementById("p-titlu").textContent = item.titlu;
+    document.getElementById("p-img").src = item.img;
+    document.getElementById("p-img").alt = item.titlu;
+    document.getElementById("p-caption").textContent = item.caption;
+    document.getElementById("p-pret").textContent = item.pret;
+    document.getElementById("p-desc").textContent = item.desc;
+    document.getElementById("p-lista").innerHTML =
+        "<li><strong>Culori disponibile:</strong> " + item.culori + "</li>" +
+        "<li><strong>Mărimi disponibile:</strong> " + item.marimi + "</li>" +
+        "<li><strong>Material:</strong> " + item.material + "</li>";
+}
+</script>
+
+<footer>
+    <a href="politica.html">Politica de confidențialitate</a>
+    <p>MOVESTORE 2026</p>
+</footer>
+<a href="contact.html#formular-cerere" class="btn-mobil-fix">📩 Comandă acum</a>
+</body>
+</html>
